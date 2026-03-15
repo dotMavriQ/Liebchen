@@ -1,5 +1,9 @@
 # Liebchen
 
+<p align="center">
+  <img src="liebchencropped.png" alt="Liebchen" width="200">
+</p>
+
 > **Disclaimer:** This tool interacts with Library Genesis. It is intended solely for downloading books that are in the public domain or otherwise legally available for free distribution. The author does not condone copyright infringement or the unauthorized distribution of copyrighted material. You are responsible for ensuring that your use of this tool complies with all applicable laws in your jurisdiction. Use at your own risk.
 
 A Lua-based book downloader that searches [Library Genesis](https://libgen.li) for books and batch-downloads them via [aria2](https://aria2.github.io/) (with a curl fallback).
